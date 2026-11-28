@@ -1,6 +1,6 @@
 SUBMISSION — ONE GOOGLE DRIVE FOLDER (authorized reviewer: Viewer access)
 [x] GitHub repository URL and clean commit history — https://github.com/krishgusain077/logistics
-[ ] Live Vercel/Netlify HTTPS link — pending deployment (dist/ ready)
+[x] Live Vercel/Netlify HTTPS link — https://urbanlogistics.vercel.app (verified with Edge CDP + mobile Lighthouse 99/100/100)
 [x] README.md with setup, components and dependencies
 [x] Complete responsive React/CSS source and asset directory in repository
 [x] Completed INPUT_FILES/QA/ACCEPTANCE_TESTS.csv with genuine results

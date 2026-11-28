@@ -3,7 +3,7 @@
 Responsive single-page React marketing landing page for **Urban Logistics India**, built with React 18, Vite 5, and CSS Modules (mobile-first, BEM-style class names).
 
 **Job ID:** TCUgvPNmp65lQWPmL0FX  
-**Live Preview:** _(pending Vercel/Netlify deployment)_  
+**Live Preview:** https://urbanlogistics.vercel.app  
 **GitHub Repo:** https://github.com/krishgusain077/logistics  
 **Source Directory:** `INPUT_FILES/STARTER_REACT/`
 
