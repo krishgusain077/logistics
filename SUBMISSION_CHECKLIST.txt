@@ -4,7 +4,7 @@ SUBMISSION — ONE GOOGLE DRIVE FOLDER (authorized reviewer: Viewer access)
 [x] README.md with setup, components and dependencies
 [x] Complete responsive React/CSS source and asset directory in repository
 [x] Completed INPUT_FILES/QA/ACCEPTANCE_TESTS.csv with genuine results
-[ ] Finished-page screenshots at mobile/tablet/desktop — pending live browser QA
+[x] Finished-page screenshots at mobile/tablet/desktop — saved in qa-screenshots/ (urban_320.png, urban_390.png, urban_768.png, urban_1024.png, urban_1200.png, urban_1440.png)
 [x] Lighthouse score and environment details — 3 runs: 100/100/100 on local preview (Lighthouse CLI 13.6.0, headless Edge, mobile, 28 Nov 2026)
 [x] COMPLETION_NOTE.txt summarizing what was built and what was tested
 [ ] Folder link shared view-only with the authorized reviewer
