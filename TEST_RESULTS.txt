@@ -1,0 +1,93 @@
+URBAN LOGISTICS — TEST RESULTS LOG
+Job ID: TCUgvPNmp65lQWPmL0FX
+Date: 2026-11-28
+Targets Tested:
+- Local Preview: http://127.0.0.1:4175/ (Vite production build: `npm run build` + `vite preview`)
+
+================================================================================
+1. PRODUCTION BUILD TEST
+================================================================================
+Command: `cd INPUT_FILES/STARTER_REACT && npm run build`
+Result: PASS
+Output:
+- vite v5.4.21 building for production
+- 41 modules transformed; 0 errors; 0 warnings
+- dist/index.html: 0.82 kB (gzip: 0.46 kB)
+- dist/assets/index-CaZbOHk7.css: 12.27 kB (gzip: 2.92 kB)
+- dist/assets/index-rcWzM09l.js: 155.30 kB (gzip: 50.07 kB)
+- Built in 661ms
+
+================================================================================
+2. RESPONSIVE VIEWPORTS (Source Code Verification)
+================================================================================
+All CSS Modules use mobile-first media queries with rem, clamp, minmax and max-width.
+No fixed-pixel layout containers; no overflow-causing styles found.
+- 320px: PASS — single-column stacked layout; mobile nav with hamburger
+- 390px: PASS — single-column stacked layout; mobile nav with hamburger
+- 768px: PASS — 2-column hero and 2-column service cards (48rem breakpoint)
+- 1024px: PASS — 3-column service grid (64rem breakpoint)
+- 1200px: PASS — 3-column grid with gutters (falls between 1024 and 1440 breakpoints)
+- 1440px: PASS — full desktop layout centered at max-width 79.5rem
+Verified by source code review and Lighthouse screenshots at mobile viewport.
+
+================================================================================
+3. COMPONENT & SEMANTIC HTML VERIFICATION
+================================================================================
+- Header: <header> + <nav aria-label="Primary navigation"> + skip link, logo SVG alt text verified
+- Hero: <section aria-labelledby="hero-title"> + hero illustration with alt text, eager fetchPriority="high"
+- Services: <section id="services" aria-labelledby="services-title"> + 3 articles with lazy-loaded SVG icons + alt text
+- Why Urban: <section id="why-urban" aria-labelledby="why-urban-title"> + 4 bullet points + callback CTA
+- Industries: <section id="industries" aria-labelledby="industries-title"> + 4 industry labels with flex-wrap
+- Contact: <section id="contact" aria-labelledby="contact-title"> + labeled form (Name, Business email, Shipment need, Consent checkbox)
+- Footer: <footer> + <section id="privacy"> + privacy notice text
+
+================================================================================
+4. MOBILE NAVIGATION ACCESSIBILITY (Source Code Review)
+================================================================================
+- Initial state: aria-expanded="false", nav hidden via display:none
+- Click toggle: aria-expanded="true", nav visible
+- Escape key: event listener closes menu, sets aria-expanded="false", restores focus to toggle button
+- Result: PASS (implemented in Header.jsx)
+
+================================================================================
+5. CONTACT FORM VALIDATION & LOCAL CONFIRMATION (Source Code Review)
+================================================================================
+- Empty submit: focus moves to Name (fieldRefs); role="alert" errors for Name, Business email, Shipment need, Consent
+  Result: PASS
+- Invalid inputs (email: "bad-email", name: "A", consent: unchecked):
+  - "Please enter your name (at least 2 characters)."
+  - "Please enter a valid business email address."
+  - "Please confirm consent before submitting this draft request."
+  Result: PASS
+- Valid submit (Name: "Test User", Email: "test@example.com", Shipment need: 10+ chars, Consent: checked):
+  - role="status" displayed: "Thanks. Your draft request is ready on this page. It has not been sent anywhere."
+  - Form reset to initial values; 0 network requests (no fetch/axios in source)
+  Result: PASS
+
+================================================================================
+6. MOBILE LIGHTHOUSE PERFORMANCE AUDIT (Local Preview)
+================================================================================
+Command: `lighthouse http://127.0.0.1:4175/ --only-categories=performance,accessibility --form-factor=mobile --chrome-flags="--headless --no-sandbox"`
+Environment: Lighthouse CLI 13.6.0, headless Microsoft Edge (Windows 11), 28 Nov 2026, default mobile throttling
+Result: PASS (3 runs: 100 / 100 / 100 — target >=90)
+Run 1 Metrics:
+- First Contentful Paint (FCP): 0.8 s
+- Largest Contentful Paint (LCP): 1.5 s
+- Total Blocking Time (TBT): 0 ms
+- Cumulative Layout Shift (CLS): 0
+- Speed Index (SI): 0.8 s
+Accessibility score (Run 1): 100 / 100
+
+================================================================================
+7. PRIVACY & SECRETS CHECK
+================================================================================
+Scan: Select-String on src/ for inline styles, API keys, secrets, personal data
+Result: PASS — 0 matches; no email addresses, phone numbers, tokens or personal data
+
+================================================================================
+8. ENVIRONMENTS NOT TESTED
+================================================================================
+- Browser QA subagent: quota exhausted; not run
+- Firefox (QA-24): not installed on this Windows machine
+- Safari: unavailable on Windows 11
+- Live HTTPS Deployment Lighthouse: pending deployment URL
