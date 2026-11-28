@@ -1,0 +1,187 @@
+.contact {
+  background-color: var(--pale);
+  padding: 2.75rem 1.25rem 3.25rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.banner {
+  min-width: 0;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  color: var(--primary);
+  font-size: clamp(1.5rem, 3.8vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.card {
+  min-width: 0;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.1rem;
+}
+
+.field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.label {
+  color: var(--primary);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #C6D2CF;
+  border-radius: 0.625rem;
+  background-color: var(--bg);
+  color: var(--primary);
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.textarea {
+  min-height: 5.5rem;
+  resize: vertical;
+}
+
+.input:focus,
+.textarea:focus {
+  background-color: var(--white);
+  border-color: var(--accent-accessible);
+}
+
+.inputError {
+  border-color: var(--error);
+  background-color: var(--error-bg);
+}
+
+.checkboxField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.checkbox {
+  width: 1.25rem;
+  height: 1.25rem;
+  min-width: 1.25rem;
+  margin-top: 0.1rem;
+  accent-color: var(--accent-accessible);
+  cursor: pointer;
+}
+
+.checkboxLabel {
+  color: var(--primary);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.error {
+  margin: 0;
+  color: var(--error);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.submit {
+  width: 100%;
+  min-height: 2.85rem;
+  padding: 0.75rem 1.75rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background-color: var(--accent-accessible);
+  color: var(--white);
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit:hover {
+  background-color: var(--accent-hover);
+}
+
+.status {
+  min-height: 1.25rem;
+}
+
+.confirmation {
+  margin: 0.25rem 0 0;
+  padding: 0.85rem 1rem;
+  border-radius: 0.625rem;
+  background-color: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid #ABEFC6;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+@media (min-width: 48rem) {
+  .contact {
+    padding: 3.5rem 2rem;
+  }
+
+  .card {
+    padding: 2rem;
+  }
+
+  .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .submit {
+    width: auto;
+    align-self: flex-start;
+  }
+}
+
+@media (min-width: 64rem) {
+  .contact {
+    padding: 4rem 2.5rem;
+  }
+}
