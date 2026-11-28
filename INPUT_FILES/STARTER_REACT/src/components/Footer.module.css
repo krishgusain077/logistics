@@ -1,0 +1,68 @@
+.footer {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.privacy {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 1rem 0;
+  scroll-margin-top: 5.5rem;
+}
+
+.privacyText {
+  margin: 0;
+  color: #DCE7EA;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.bar {
+  padding: 0.95rem 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+}
+
+.copyright {
+  color: #DCE7EA;
+  font-size: 0.88rem;
+}
+
+.sep {
+  color: #8BA0A8;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 48rem) {
+  .inner {
+    padding: 0 2rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .inner {
+    padding: 0 2.5rem;
+  }
+}
