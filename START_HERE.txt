@@ -1,0 +1,25 @@
+URBAN LOGISTICS — RESPONSIVE REACT LANDING PAGE
+Job ID: TCUgvPNmp65lQWPmL0FX
+Compensation: INR 855 | Deadline: 01 December 2026 | Duration: 3 business days
+
+OBJECTIVE
+Create a mobile-first React marketing landing page from the supplied Urban Logistics desktop/mobile design references and brand assets. This includes Header, Hero, Services, Why Urban, Industries, contact CTA and Footer. The implementation is the freelancer's assignment; the supplied React project is an unfinished starting point.
+
+EXACT INPUTS
+- INPUT_FILES/DESIGN_REFERENCES/desktop_1440.png + desktop_1440.svg
+- INPUT_FILES/DESIGN_REFERENCES/mobile_390.png + mobile_390.svg
+- INPUT_FILES/CONTENT_AND_DESIGN_SPEC.md
+- INPUT_FILES/BRAND_ASSETS/ (logo, hero artwork, 3 service illustrations in SVG and PNG)
+- INPUT_FILES/STARTER_REACT/ (runnable Vite/React structural starter)
+- INPUT_FILES/QA/ACCEPTANCE_TESTS.csv and TESTING_NOTES.md
+
+STEPS
+1. Review both visual references, full copy, brand colors, typography and supplied images.
+2. Initialize the Vite starter; create reusable functional Header, Hero, Services, Why Urban, Industries, Contact and Footer components.
+3. Apply semantic HTML5 and scoped CSS Modules, matching the references using fluid widths and mobile-first media queries. Make navigation and anchors keyboard-accessible.
+4. Implement the contact enquiry form with client-side validation and local-only confirmation; do not send data to a server or claim successful delivery.
+5. Optimize imagery; run production build, test Chrome and Firefox, check 320/390/768/1024/1440px and document genuine Lighthouse performance (target >=90).
+6. Deliver GitHub repository link, live HTTPS deployment link and README, with a completed QA record and short completion note through one shared Google Drive folder (Viewer access for authorized reviewer) by 01 December 2026.
+
+ACCEPTANCE
+Functional React components and hooks; clean modular CSS, no inline styles; semantic HTML5; correct palette/typography; reflow without horizontal overflow; links and local form validation work; production build succeeds; Lighthouse target >=90 (report actual result); clean commit history and genuine testing evidence.

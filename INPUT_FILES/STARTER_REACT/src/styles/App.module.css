@@ -1,0 +1,98 @@
+:global(:root) {
+  --primary: #142B37;
+  --accent: #20A887;
+  --accent-accessible: #167D64;
+  --accent-hover: #116450;
+  --pale: #EAF8F4;
+  --pale-btn: #E6ECEA;
+  --pale-btn-hover: #D8E2DF;
+  --warm: #F6C98B;
+  --bg: #F8FAF8;
+  --muted: #5B717B;
+  --white: #FFFFFF;
+  --border: #DCE4E2;
+  --error: #B42318;
+  --error-bg: #FEF3F2;
+  --success-bg: #ECFDF3;
+  --success-text: #14532D;
+  --max-width: 79.5rem;
+}
+
+:global(*),
+:global(*::before),
+:global(*::after) {
+  box-sizing: border-box;
+}
+
+:global(html) {
+  scroll-behavior: smooth;
+}
+
+:global(body) {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+:global(img) {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:global(button),
+:global(input),
+:global(textarea) {
+  font: inherit;
+}
+
+:global(:focus-visible) {
+  outline: 3px solid var(--warm);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(html) {
+    scroll-behavior: auto;
+  }
+
+  :global(*),
+  :global(*::before),
+  :global(*::after) {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg);
+  color: var(--primary);
+}
+
+.main {
+  flex: 1;
+}
+
+.skipLink {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 100;
+  padding: 0.65rem 1.1rem;
+  border-radius: 0.5rem;
+  background-color: var(--primary);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skipLink:focus {
+  left: 0.75rem;
+}

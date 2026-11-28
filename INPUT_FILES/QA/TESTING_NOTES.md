@@ -1,0 +1,2 @@
+# Test evidence instructions
+Run the finished build at 320, 390, 768, 1024 and 1440 CSS pixels. Record browser/version and whether testing uses viewport emulation or actual devices. Capture screenshots of the finished page and provide actual Lighthouse results; do not estimate scores. In the acceptance CSV, replace NOT_RUN with PASS, FAIL or BLOCKED and add reproduction evidence for failed checks. Do not claim Safari testing unless performed.

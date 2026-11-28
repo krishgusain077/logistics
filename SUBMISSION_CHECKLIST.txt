@@ -1,0 +1,11 @@
+SUBMISSION — ONE GOOGLE DRIVE FOLDER (authorized reviewer: Viewer access)
+[ ] GitHub repository URL and clean commit history
+[ ] Live Vercel/Netlify HTTPS link
+[ ] README.md with setup, components and dependencies
+[ ] Complete responsive React/CSS source and asset directory in repository
+[ ] Completed INPUT_FILES/QA/ACCEPTANCE_TESTS.csv with genuine results
+[ ] Finished-page screenshots at mobile/tablet/desktop
+[ ] Lighthouse score and environment details; record actual output
+[ ] COMPLETION_NOTE.txt summarizing what was built and what was tested
+[ ] Folder link shared view-only with the authorized reviewer
+Do not include any private credentials or invented test evidence.
