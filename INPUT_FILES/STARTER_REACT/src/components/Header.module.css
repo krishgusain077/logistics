@@ -1,0 +1,155 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: none;
+}
+
+.logo {
+  height: 2.25rem;
+  width: auto;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background-color: var(--pale);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.menuButton:hover {
+  background-color: var(--pale-btn-hover);
+}
+
+.nav {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.navOpen {
+  display: flex;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.25rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.navLink:hover {
+  color: var(--accent-accessible);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0.75rem;
+  background-color: var(--accent-accessible);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+}
+
+.cta:hover {
+  background-color: var(--accent-hover);
+}
+
+@media (min-width: 48rem) {
+  .inner {
+    flex-wrap: nowrap;
+    padding: 0.9rem 2rem;
+  }
+
+  .logo {
+    height: 2.5rem;
+  }
+
+  .menuButton {
+    display: none;
+  }
+
+  .nav {
+    display: flex;
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.75rem;
+    padding: 0;
+    border-top: 0;
+  }
+
+  .navList {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.75rem;
+  }
+
+  .navLink {
+    min-height: 2.5rem;
+    padding: 0.25rem 0;
+  }
+}
+
+@media (min-width: 64rem) {
+  .inner {
+    padding: 1rem 2.5rem;
+  }
+
+  .nav {
+    gap: 2.25rem;
+  }
+
+  .navList {
+    gap: 2.25rem;
+  }
+}
